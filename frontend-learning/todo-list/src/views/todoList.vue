@@ -112,7 +112,7 @@ const remaining = computed(()=>{
 })
 const emptyText = computed(()=>{
     if(filter.value==='active'){
-        return '暂无未完成事项'
+        return '暂无未完成的事项'
     }
     if(filter.value==='done'){
         return '还没有完成任何事情'
